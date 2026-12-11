@@ -3,9 +3,6 @@ I'm a Full-Stack Web Developer focused on creating exception ERP Systems using N
 
 I'm also a CS student (Data Science track) at TIP Quezon City, graduating in 2027. JavaScript is my main language.
 
-Things I've built
-
-
 **Things I've built**
 - **[ERP for a Private Company](https://github.com/domnclp/ERP-System-Example)**: it replaces the company's manual Excel payroll and paper processes, one module at a time. Payroll came first. Attendance, employee records, inventory, equipment maintenance and freight itineraries followed.
 - **[Harmonics](https://github.com/domnclp/Harmonics)**: a planner that starts from your schedule instead of a to-do list. You plan the day, track routines, and see your patterns over time. Solo project. React + TypeScript front end, Express + Prisma API, Supabase.
