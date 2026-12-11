@@ -1,5 +1,5 @@
 Angel Dominic Lopez
-I'm a Full-Stack Web Developer focused on creating exception ERP Systems using Next.js 16, React 19, TypeScript, CSS v4, Supabase, zod, and Vercel. 
+I'm a Full-Stack Web Developer focused on creating exceptional ERP Systems using Next.js 16, React 19, TypeScript, CSS v4, Supabase, zod, and Vercel. 
 
 I'm also a CS student (Data Science track) at TIP Quezon City, graduating in 2027. JavaScript is my main language.
 
