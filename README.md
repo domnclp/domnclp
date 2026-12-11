@@ -1,10 +1,11 @@
 Angel Dominic Lopez
-I'm the only developer at Anglowealth Enterprises, a government procurement company in Antipolo. I build the ERP that our 15-person admin office uses every day. Most of them are business grads, not engineers, so the software has to work without a manual. Right now I'm tightening its security and data protection.
+I'm a Full-Stack Web Developer focused on creating exception ERP Systems using Next.js 16, React 19, TypeScript, CSS v4, Supabase, zod, and Vercel. 
 
 I'm also a CS student (Data Science track) at TIP Quezon City, graduating in 2027. JavaScript is my main language.
 
 Things I've built
 
+ERP for a Private Company: it replaces the company's manual Excel payroll and paper processes, one module at a time. Payroll came first. Attendance, employee records, inventory, equipment maintenance and freight itineraries followed.
 Harmonics: a planner that starts from your schedule instead of a to-do list. You plan the day, track routines, and see your patterns over time. Solo project. React + TypeScript front end, Express + Prisma API, Supabase.
 LawGetherness: paste a draft barangay ordinance and 200 simulated residents react to it, explain why, and the app turns that into amendments. It runs fully offline on a laptop GPU (Ollama + Gemma 3), so a confidential draft never leaves the room. Built for AppBuildersPH 2026 with Zyrene Tapayan; I wrote the engine.
 PathClear: our thesis, with a team of four. It's a smart-glasses project that segments the walkway ahead: Fast-SCNN trained on Cityscapes, cut down to 10 classes, exported to TFLite, plus a TinyML branch for an ESP32.
